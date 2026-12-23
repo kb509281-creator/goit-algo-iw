@@ -1,0 +1,31 @@
+test_age_tie (test_work.ScheduleTests.test_age_tie) ... ok
+test_empty (test_work.ScheduleTests.test_empty) ... ok
+test_impossible (test_work.ScheduleTests.test_impossible) ... ok
+test_priority_over_age (test_work.ScheduleTests.test_priority_over_age) ... ok
+test_sample (test_work.ScheduleTests.test_sample) ... ok
+test_fixed_coordinate (test_work.SearchTests.test_fixed_coordinate) ... ok
+test_invalid_args (test_work.SearchTests.test_invalid_args) ... ok
+test_many_seeds (test_work.SearchTests.test_many_seeds) ... ok
+test_zero_iterations (test_work.SearchTests.test_zero_iterations) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.048s
+
+OK
+Розклад занять:
+Наталія Шевченко, 29 років, email: n.shevchenko@example.com
+  Викладає предмети: Біологія, Хімія
+Дмитро Бондаренко, 35 років, email: d.bondarenko@example.com
+  Викладає предмети: Інформатика, Фізика
+Олександр Іваненко, 45 років, email: o.ivanenko@example.com
+  Викладає предмети: Математика
+Усього викладачів: 3
+Hill Climbing:
+Розв'язок: [-8.015995241272833e-05, -0.00013658839833041725]  Значення: 2.508200853e-08
+
+Random Local Search:
+Розв'язок: [0.002099774145834808, -0.0003309682381799871]  Значення: 4.518591438e-06
+
+Simulated Annealing:
+Розв'язок: [-0.0003576320544779344, -0.0010093535251208107]  Значення: 1.146695225e-06
+
